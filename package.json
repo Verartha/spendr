@@ -2,6 +2,7 @@
   "name": "spendr",
   "version": "0.1.0",
   "private": true,
+  "description": "AI Spend Tracker — drop in your AI vendor invoices, get unified dashboard + cost optimization insights powered by Xiaomi MiMo.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
